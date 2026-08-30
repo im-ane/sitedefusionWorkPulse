@@ -38,7 +38,10 @@
 
 *,*::before,*::after{ box-sizing:border-box; }
 
-html{ -webkit-text-size-adjust:100%; }
+html{
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:smooth;
+}
 
 body{
   margin:0;
@@ -47,12 +50,17 @@ body{
   background:var(--paper-0);
   line-height:1.55;
   -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  width:100%;
 }
+
+img,svg,canvas{ max-width:100%; }
 
 .wrap{
   max-width:600px;
   margin:0 auto;
-  padding:0 22px;
+  padding:0 20px;
+  width:100%;
 }
 
 h1,h2,h3{
@@ -72,6 +80,9 @@ code{
   padding:2px 8px;
   font-size:0.95em;
   color:var(--navy-800);
+  word-break:break-word;
+  white-space:normal;
+  display:inline-block;
 }
 
 /* ---------- Header / hero ---------- */
@@ -345,6 +356,18 @@ code{
 }
 
 /* ---------- Responsive ---------- */
+
+@media (max-width:380px){
+  .wrap{ padding:0 16px; }
+  .hero{ padding:40px 0 56px; }
+  .brand__name{ font-size:24px; }
+  .hero__subtitle{ font-size:14px; }
+  .section{ padding:36px 0; }
+  .section__title{ font-size:19px; }
+  .btn--large{ padding:16px 16px; font-size:15.5px; }
+  .qr-card{ padding:24px 18px; }
+  .qr-card__code{ width:148px; height:148px; }
+}
 
 @media (min-width:640px){
   .hero{ padding:64px 0 84px; }

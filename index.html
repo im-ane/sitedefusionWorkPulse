@@ -30,33 +30,20 @@
 
   <main>
 
-    <!-- 1. TELECHARGEMENT -->
-    <section class="section wrap" id="download">
-      <p class="eyebrow">Étape 1</p>
-      <h1 class="section__title">Télécharger WorkPulse</h1>
-      <p class="section__text">
-        Téléchargez l'application WorkPulse sur votre téléphone Android.
-      </p>
-
-      <button id="downloadBtn" class="btn btn--primary btn--large">
-        <span class="btn__icon" aria-hidden="true">📱</span>
-        <span>Télécharger l'application</span>
-      </button>
-
-      <p class="hint">Le téléchargement démarre automatiquement dans votre navigateur.</p>
-    </section>
-
-    <!-- 2. GUIDE D'INSTALLATION -->
+    <!-- 1. GUIDE D'INSTALLATION -->
     <section class="section wrap" id="install">
-      <p class="eyebrow">Étape 2</p>
-      <h2 class="section__title">Comment installer l'application ?</h2>
+      <p class="eyebrow">Avant de commencer</p>
+      <h1 class="section__title">Comment installer WorkPulse ?</h1>
+      <p class="section__text">
+        Voici les étapes à suivre pour installer l'application sur votre téléphone Android.
+      </p>
 
       <ol class="steps">
         <li class="steps__item">
           <span class="steps__marker">1</span>
           <div class="steps__body">
             <h3>Télécharger</h3>
-            <p>Appuyez sur <strong>Télécharger l'application</strong>.</p>
+            <p>Appuyez sur <strong>Télécharger l'application</strong> un peu plus bas.</p>
           </div>
         </li>
         <li class="steps__item">
@@ -88,10 +75,31 @@
           </div>
         </li>
       </ol>
+
+      <a href="#download" class="btn btn--primary btn--large">
+        <span class="btn__icon" aria-hidden="true">⬇️</span>
+        <span>Passer au téléchargement</span>
+      </a>
+    </section>
+
+    <!-- 2. TELECHARGEMENT -->
+    <section class="section wrap section--muted" id="download">
+      <p class="eyebrow">Étape 1</p>
+      <h2 class="section__title">Télécharger WorkPulse</h2>
+      <p class="section__text">
+        Téléchargez l'application WorkPulse sur votre téléphone Android.
+      </p>
+
+      <button id="downloadBtn" class="btn btn--primary btn--large">
+        <span class="btn__icon" aria-hidden="true">📱</span>
+        <span>Télécharger l'application</span>
+      </button>
+
+      <p class="hint">Le téléchargement démarre automatiquement dans votre navigateur.</p>
     </section>
 
     <!-- 3. QR CODE -->
-    <section class="section wrap section--muted" id="qr">
+    <section class="section wrap" id="qr">
       <div class="qr-card">
         <div id="qrcode" class="qr-card__code" aria-label="QR code vers cette page"></div>
         <p class="qr-card__text">
@@ -101,7 +109,7 @@
     </section>
 
     <!-- 4. PREMIERE CONNEXION -->
-    <section class="section wrap" id="login">
+    <section class="section wrap section--muted" id="login">
       <p class="eyebrow">Étape 3</p>
       <h2 class="section__title">Première connexion</h2>
 
@@ -133,7 +141,7 @@
     </section>
 
     <!-- 5. AIDE -->
-    <section class="section wrap section--muted" id="help">
+    <section class="section wrap" id="help">
       <h2 class="section__title">Besoin d'aide ?</h2>
       <p class="section__text">
         Si vous rencontrez un problème lors du téléchargement, de l'installation ou de votre première connexion, contactez l'administrateur.
