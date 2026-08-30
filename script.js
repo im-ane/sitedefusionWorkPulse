@@ -2,10 +2,10 @@
 // WorkPulse — configuration
 // =========================================================
 
-// URL HTTPS directe du fichier APK (ex : lien d'une GitHub Release).
-// Remplacer cette valeur à chaque nouvelle version de l'application —
-// c'est la SEULE ligne à modifier pour mettre à jour le téléchargement.
-const APK_URL = "APK_URL";
+// URL du fichier APK. Par défaut, l'APK est servi depuis ce même site
+// (Render Static Site). Pour une nouvelle version : remplacez le fichier
+// WorkPulse.apk dans ce dossier et poussez sur Git.
+const APK_URL = "./WorkPulse.apk";
 
 // URL WhatsApp de l'administrateur (optionnelle).
 // Laisser vide pour ne pas afficher le bouton.
