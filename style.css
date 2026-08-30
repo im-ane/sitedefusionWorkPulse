@@ -23,6 +23,9 @@
 
   --font-display:'Sora', 'Inter', system-ui, sans-serif;
   --font-body:'Inter', system-ui, sans-serif;
+  --font-arabic:'Noto Kufi Arabic', 'Sora', 'Inter', sans-serif;
+
+  --floating-bar-h:82px;
 
   --radius-sm:10px;
   --radius-md:16px;
@@ -52,6 +55,7 @@ body{
   -webkit-font-smoothing:antialiased;
   overflow-x:hidden;
   width:100%;
+  padding-bottom:var(--floating-bar-h);
 }
 
 img,svg,canvas{ max-width:100%; }
@@ -84,6 +88,36 @@ code{
   white-space:normal;
   display:inline-block;
 }
+
+/* ---------- Language switch (static, top of page) ---------- */
+
+.lang-switch{
+  display:flex;
+  justify-content:center;
+  gap:6px;
+  padding-top:14px;
+  padding-bottom:14px;
+  background:var(--navy-900);
+}
+.lang-btn{
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:12.5px;
+  color:#9AA6C2;
+  background:transparent;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:20px;
+  padding:6px 16px;
+  cursor:pointer;
+  transition:background .15s ease, color .15s ease, border-color .15s ease;
+}
+.lang-btn:hover{ color:#fff; }
+.lang-btn.is-active{
+  background:var(--teal-500);
+  border-color:var(--teal-500);
+  color:#fff;
+}
+.lang-btn:focus-visible{ outline:2px solid var(--teal-400); outline-offset:2px; }
 
 /* ---------- Header / hero ---------- */
 
@@ -343,6 +377,30 @@ code{
   box-shadow:0 8px 20px rgba(37,211,102,.28);
 }
 
+/* ---------- Floating download bar (always visible) ---------- */
+
+.floating-download{
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:0;
+  z-index:40;
+  display:flex;
+  justify-content:center;
+  padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  border-top:1px solid var(--border);
+  box-shadow:0 -8px 24px rgba(15,26,48,.08);
+}
+.btn--floating{
+  width:100%;
+  max-width:600px;
+  padding:15px 20px;
+  font-size:15.5px;
+}
+
 /* ---------- Footer ---------- */
 
 .footer{
@@ -375,3 +433,47 @@ code{
   .section{ padding:56px 0; }
   .section__title{ font-size:26px; }
 }
+
+/* ============================================================
+   Arabic (RTL text only — the page layout never mirrors).
+   Only text-bearing elements get direction:rtl/text-align:right.
+   Flex containers (steps, login rows, buttons, cards) are left
+   untouched on purpose, so icons/markers/buttons stay in place.
+   ============================================================ */
+
+body.lang-ar :is(
+  .section__title,
+  .section__text,
+  .eyebrow,
+  .hero__subtitle,
+  .hint,
+  .qr-card__text,
+  .steps__body h3,
+  .steps__body p,
+  .login-steps__item h3,
+  .login-steps__item p,
+  .password-row,
+  .callout__title,
+  .callout p,
+  .btn__label
+){
+  font-family:var(--font-arabic);
+  direction:rtl;
+  text-align:right;
+}
+
+/* Section text blocks are centered around a ch-based max-width tuned
+   for Latin script; let Arabic paragraphs use the full column instead. */
+body.lang-ar .section__text,
+body.lang-ar .qr-card__text{
+  max-width:none;
+}
+
+body.lang-ar h1,
+body.lang-ar h2,
+body.lang-ar h3{
+  font-family:var(--font-arabic);
+}
+
+/* Password code stays LTR and unstyled by the Arabic rules above. */
+body.lang-ar code{ direction:ltr; }
