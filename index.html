@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>WorkPulse — Installer l'application</title>
+<meta name="description" content="Téléchargez et installez l'application WorkPulse sur votre téléphone Android.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="hero">
+    <div class="hero__pulse" aria-hidden="true">
+      <svg viewBox="0 0 600 80" preserveAspectRatio="none">
+        <polyline class="pulse-line" points="0,40 90,40 110,15 130,65 150,40 180,40 200,10 220,70 240,40 600,40" />
+      </svg>
+    </div>
+    <div class="wrap hero__content">
+      <div class="brand">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">WorkPulse</span>
+      </div>
+      <p class="hero__subtitle">Application mobile de gestion des employés</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. TELECHARGEMENT -->
+    <section class="section wrap" id="download">
+      <p class="eyebrow">Étape 1</p>
+      <h1 class="section__title">Télécharger WorkPulse</h1>
+      <p class="section__text">
+        Téléchargez l'application WorkPulse sur votre téléphone Android.
+      </p>
+
+      <button id="downloadBtn" class="btn btn--primary btn--large">
+        <span class="btn__icon" aria-hidden="true">📱</span>
+        <span>Télécharger l'application</span>
+      </button>
+
+      <p class="hint">Le téléchargement démarre automatiquement dans votre navigateur.</p>
+    </section>
+
+    <!-- 2. GUIDE D'INSTALLATION -->
+    <section class="section wrap" id="install">
+      <p class="eyebrow">Étape 2</p>
+      <h2 class="section__title">Comment installer l'application ?</h2>
+
+      <ol class="steps">
+        <li class="steps__item">
+          <span class="steps__marker">1</span>
+          <div class="steps__body">
+            <h3>Télécharger</h3>
+            <p>Appuyez sur <strong>Télécharger l'application</strong>.</p>
+          </div>
+        </li>
+        <li class="steps__item">
+          <span class="steps__marker">2</span>
+          <div class="steps__body">
+            <h3>Ouvrir le fichier</h3>
+            <p>Une fois le téléchargement terminé, ouvrez le fichier <strong>WorkPulse.apk</strong> depuis la notification de téléchargement ou depuis le dossier <strong>Téléchargements</strong>.</p>
+          </div>
+        </li>
+        <li class="steps__item">
+          <span class="steps__marker">3</span>
+          <div class="steps__body">
+            <h3>Autoriser l'installation</h3>
+            <p>Android peut afficher un message indiquant que l'installation depuis cette source est bloquée. Dans ce cas, appuyez sur <strong>Paramètres</strong>, autorisez temporairement l'installation depuis cette source, puis revenez à l'installation.</p>
+          </div>
+        </li>
+        <li class="steps__item">
+          <span class="steps__marker">4</span>
+          <div class="steps__body">
+            <h3>Installer</h3>
+            <p>Appuyez sur <strong>Installer</strong>.</p>
+          </div>
+        </li>
+        <li class="steps__item">
+          <span class="steps__marker">5</span>
+          <div class="steps__body">
+            <h3>Ouvrir WorkPulse</h3>
+            <p>Une fois l'installation terminée, appuyez sur <strong>Ouvrir</strong>.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 3. QR CODE -->
+    <section class="section wrap section--muted" id="qr">
+      <div class="qr-card">
+        <div id="qrcode" class="qr-card__code" aria-label="QR code vers cette page"></div>
+        <p class="qr-card__text">
+          Vous pouvez également scanner ce QR code avec votre téléphone pour accéder à la page d'installation.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. PREMIERE CONNEXION -->
+    <section class="section wrap" id="login">
+      <p class="eyebrow">Étape 3</p>
+      <h2 class="section__title">Première connexion</h2>
+
+      <div class="login-steps">
+        <div class="login-steps__item">
+          <span class="login-steps__marker">1</span>
+          <div>
+            <h3>Connectez-vous</h3>
+            <p>Utilisez l'identifiant professionnel fourni par l'administrateur.</p>
+            <p class="password-row">Mot de passe initial : <code>newUser@2026</code></p>
+          </div>
+        </div>
+        <div class="login-steps__item">
+          <span class="login-steps__marker">2</span>
+          <div>
+            <h3>Changez votre mot de passe</h3>
+            <p>Lors de votre première connexion, WorkPulse vous demandera obligatoirement de créer un nouveau mot de passe. Vous devez effectuer cette étape avant d'accéder à l'application.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="callout__icon" aria-hidden="true">⚠️</span>
+        <div>
+          <p class="callout__title">Important</p>
+          <p><code>newUser@2026</code> est uniquement votre mot de passe initial. Vous devez le remplacer lors de votre première connexion.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AIDE -->
+    <section class="section wrap section--muted" id="help">
+      <h2 class="section__title">Besoin d'aide ?</h2>
+      <p class="section__text">
+        Si vous rencontrez un problème lors du téléchargement, de l'installation ou de votre première connexion, contactez l'administrateur.
+      </p>
+      <div id="whatsappSlot"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>WorkPulse</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
