@@ -28,20 +28,9 @@ function triggerApkDownload() {
 document.getElementById("downloadBtn").addEventListener("click", triggerApkDownload);
 document.getElementById("floatingDownloadBtn").addEventListener("click", triggerApkDownload);
 
-// =========================================================
-// QR code — pointe toujours vers cette page elle-même
-// =========================================================
 
-if (window.QRCode) {
-  new QRCode(document.getElementById("qrcode"), {
-    text: window.location.href,
-    width: 168,
-    height: 168,
-    colorDark: "#16233F",
-    colorLight: "#ffffff",
-    correctLevel: QRCode.CorrectLevel.M
-  });
-}
+
+
 
 // =========================================================
 // Bouton WhatsApp (affiché uniquement si WHATSAPP_URL est défini)
@@ -92,7 +81,7 @@ const translations = {
     downloadBtnLabel: "Télécharger l'application",
     downloadHint: "Le téléchargement démarre automatiquement dans votre navigateur.",
 
-    qrText: "Vous pouvez également scanner ce QR code avec votre téléphone pour accéder à la page d'installation.",
+
 
     loginEyebrow: "Étape 2",
     loginTitle: "Première connexion",
@@ -134,7 +123,6 @@ const translations = {
     downloadBtnLabel: "تحميل التطبيق",
     downloadHint: "يبدأ التحميل تلقائيًا في متصفحك.",
 
-    qrText: "يمكنك أيضًا مسح رمز QR هذا بهاتفك للوصول إلى صفحة التثبيت.",
 
     loginEyebrow: "الخطوة 2",
     loginTitle: "أول تسجيل دخول",
